@@ -1,0 +1,19 @@
+{
+  "name": "@zapo-js/store-sqljs",
+  "version": "1.0.2",
+  "description": "SQLite store provider for zapo-js",
+  "license": "MIT",
+  "author": "FgsiDev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FgsiDev/Store-SQLJs.git",
+  },
+  "main": "src/index.js",
+  "peerDependencies": {
+    "zapo-js": "^1.0.0",
+    "sql.js": ">=1.11.0"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
