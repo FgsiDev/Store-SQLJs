@@ -6,7 +6,7 @@
   "author": "FgsiDev",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/FgsiDev/Store-SQLJs.git",
+    "url": "git+https://github.com/FgsiDev/Store-SQLJs.git"
   },
   "main": "src/index.js",
   "peerDependencies": {
